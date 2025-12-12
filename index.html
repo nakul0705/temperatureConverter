@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🌡️ Temperature Converter</h1>
+        <p>Convert quickly between Celsius, Fahrenheit, and Kelvin</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="wrapper">
+
+        <div class="converter-box">
+            <h2>Convert Temperature</h2>
+
+            <div class="input-group">
+                <input type="number" id="inputTemp" placeholder="Enter value">
+            </div>
+
+            <div class="select-row">
+                <select id="unitFrom">
+                    <option value="C">Celsius (°C)</option>
+                    <option value="F">Fahrenheit (°F)</option>
+                    <option value="K">Kelvin (K)</option>
+                </select>
+
+                <button onclick="convertTemp()" class="convert-btn">Convert</button>
+            </div>
+
+            <div id="result" class="result-box">Result will appear here</div>
+        </div>
+
+        <!-- Info Section -->
+        <section class="info">
+            <h3>How It Works</h3>
+            <p>
+                Enter a temperature value above, select the unit, and click convert.
+                The system will instantly calculate the equivalent temperature in the
+                other units using accurate scientific formulas.
+            </p>
+
+            <div class="cards">
+                <div class="card">
+                    <h4>Celsius (°C)</h4>
+                    <p>Metric unit commonly used worldwide.</p>
+                </div>
+                <div class="card">
+                    <h4>Fahrenheit (°F)</h4>
+                    <p>Used mainly in the United States.</p>
+                </div>
+                <div class="card">
+                    <h4>Kelvin (K)</h4>
+                    <p>Scientific unit of absolute temperature.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 Temperature Converter | Designed by You</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
